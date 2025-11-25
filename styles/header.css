@@ -53,13 +53,34 @@
   width: 0;
 }
 
+@media (max-width:600px) {
+  .search-bar{
+    visibility: hidden;
+  }
+
+  .header .left-section .hamburger-menu{
+    display: none;
+    visibility: hidden;
+  }
+
+  .header .middle-section{
+        display: none;
+    visibility: hidden;
+  }
+
+  .header{
+    padding: 10px 15px;
+  }
+
+}
+
 
 .search-bar::placeholder{
   font-size: 16px;
 }
 
 .search-button{
-  height: 40px;
+  height: 39px;
   width: 66px;
   background-color: rgb(240, 240, 240);
   border-width: 1px;
